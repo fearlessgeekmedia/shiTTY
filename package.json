@@ -10,8 +10,11 @@
     "start": "electron . --disable-gpu --no-sandbox"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": {
+    "name": "Fearless Geek Media",
+    "email": "service@fearlessgeekmedia.com"
+  },
+  "license": "MIT",
   "type": "commonjs",
   "build": {
     "appId": "com.shitty.terminal",
